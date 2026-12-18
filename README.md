@@ -4,12 +4,17 @@ This repository is a KaerisTasaan fork of [FirestormViewer/fs-build-variables](h
 
 This fork exists to supply Firestorm build variables for the KaerisTasaan Linux inventory MCP build. The Firestorm install script pins commit `c17312d38377c003977cf5b6dcc83c6042eba194`.
 
+## Branch design
+
+- `master` is the original build-variables line.
+- `fork` holds all KaerisTasaan work.
+
 Related forks:
 
-- [KaerisTasaan/phoenix-firestorm](https://github.com/KaerisTasaan/phoenix-firestorm)
-- [KaerisTasaan/outleap](https://github.com/KaerisTasaan/outleap)
-- [KaerisTasaan/fs-build-variables](https://github.com/KaerisTasaan/fs-build-variables)
-- [KaerisTasaan/autobuild](https://github.com/KaerisTasaan/autobuild)
+- [KaerisTasaan/phoenix-firestorm `fork`](https://github.com/KaerisTasaan/phoenix-firestorm/tree/fork)
+- [KaerisTasaan/outleap `fork`](https://github.com/KaerisTasaan/outleap/tree/fork)
+- [KaerisTasaan/fs-build-variables `fork`](https://github.com/KaerisTasaan/fs-build-variables/tree/fork)
+- [KaerisTasaan/autobuild `fork`](https://github.com/KaerisTasaan/autobuild/tree/fork)
 
 The upstream build-variables notes follow.
 
