@@ -1,3 +1,18 @@
+# KaerisTasaan fork
+
+This repository is a KaerisTasaan fork of [FirestormViewer/fs-build-variables](https://github.com/FirestormViewer/fs-build-variables).
+
+This fork exists to supply Firestorm build variables for the KaerisTasaan Linux inventory MCP build. The Firestorm install script pins commit `c17312d38377c003977cf5b6dcc83c6042eba194`.
+
+Related forks:
+
+- [KaerisTasaan/phoenix-firestorm](https://github.com/KaerisTasaan/phoenix-firestorm)
+- [KaerisTasaan/outleap](https://github.com/KaerisTasaan/outleap)
+- [KaerisTasaan/fs-build-variables](https://github.com/KaerisTasaan/fs-build-variables)
+- [KaerisTasaan/autobuild](https://github.com/KaerisTasaan/autobuild)
+
+The upstream build-variables notes follow.
+
 # Overview
 This repository is intended to centralize string data common to many viewer builds
 (such as required compiler switches), both internal to Linden and external, on
